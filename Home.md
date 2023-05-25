@@ -119,11 +119,11 @@ xmlns="http://www.w3.org/TR/REC-html40">
 
 
 
-Operation | Complexity
--- | --
-Peek| O(n)
-Insertion | O(1)
-Deletion | O(1)
+Operation | Array Impl | LinkedList Impl
+-- | -- | -- 
+Peek| O(n) | O(n)
+Insertion | O(1) | O(1)
+Deletion | O(1) | O(n)
 
 
 
