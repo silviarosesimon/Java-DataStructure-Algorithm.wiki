@@ -139,6 +139,7 @@ Deletion | O(1) | O(n)
 </body>
 
 </html>
+
 # Queue
 ## **Time Complexity**
 <html xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -170,8 +171,6 @@ Access | O(n) | O(n)
 Search | O(n) | O(n)
 Insertion | O(1) | O(1)
 Deletion | O(1) | O(1)
-
-
 
 </div>
 
