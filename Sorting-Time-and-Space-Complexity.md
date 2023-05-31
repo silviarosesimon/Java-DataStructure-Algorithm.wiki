@@ -27,6 +27,7 @@ O(1)
 
 # Selection Sort
 ## Time Complexity
-O(n^2)
+The sum of first n-1 natural numbers
+(n-1)(n-1+1)/2 = (n-1)n/2 = (n^2-n)/2 = O(n^2)
 ## Space Complexity
 O(1)
