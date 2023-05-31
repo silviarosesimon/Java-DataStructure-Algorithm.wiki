@@ -5,3 +5,6 @@ T(n) = 2T(n/2) + O(n),
 When solved, the time complexity will come to O(nLogn).
 ## Space Complexity
 O(n), as we're creating temporary arrays in every recursive call.
+# Quick Sort
+## Complexity
+O(n log n) 
