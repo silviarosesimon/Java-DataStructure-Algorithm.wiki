@@ -24,3 +24,9 @@ Worst and Average case: O(n*n), when the array is in reverse order
 Best case: O(n), when the array is already sorted
 ## Space Complexity
 O(1)
+
+# Selection Sort
+## Time Complexity
+O(n^2)
+## Space Complexity
+O(1)
